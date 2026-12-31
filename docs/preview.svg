@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Cernovale Process Guard: experimental validation evidence</title>
+<desc id="desc">Windows inherited-pipe probe elapsed 8.1256 seconds, exceeding the 5-second maximum. Installed-wheel smoke and Windows file-spool contrast study passed separately. The implementation remains under review.</desc>
+<rect width="1200" height="630" fill="#F6F4EE"/>
+<g transform="translate(58 22) scale(.58) translate(-12 -12)" fill="#101C34"><path d="M12 26Q12 12 26 12L53 12Q58 12 61.5355 15.5355L69.4645 23.4645Q73 27 73 32L73 35Q73 40 69 43L53 55Q49 58 44 58L17 58Q12 58 12 53Z"/><path d="M71.6932 56.4361Q74 52 77.7165 48.6552L90.2835 37.3448Q94 34 99 34L103 34Q108 34 108 39L108 73Q108 78 104.326 81.3914L85.674 98.6086Q82 102 77 102L66 102Q61 102 61 97L61 82Q61 77 63.3068 72.5639Z"/><path d="M12 75Q12 70 17 70L38 70Q43 70 46.254 73.7963L51.746 80.2037Q55 84 55 89L55 103Q55 108 50 108L26 108Q12 108 12 94Z"/></g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#101C34">
+<text x="132" y="58" font-size="22" font-weight="700">CERNOVALE / ENGINEERING</text>
+<rect x="892" y="28" width="250" height="40" rx="20" fill="#101C34"/>
+<text x="1017" y="54" font-size="16" font-weight="700" fill="#F6F4EE" text-anchor="middle">EXPERIMENTAL / PR #1</text>
+<path d="M58 94H1142" stroke="#101C34" stroke-opacity=".18"/>
+<text x="58" y="155" font-size="55" font-weight="700">Process Guard</text>
+<text x="60" y="190" font-size="23">Researching subprocess lifecycle reliability.</text>
+<rect x="58" y="220" width="1084" height="292" rx="12" fill="#FFFFFF"/>
+<text x="84" y="259" font-size="23" font-weight="700">Native Windows adapter probe</text>
+<text x="84" y="283" font-size="17">Inherited-pipe scenario (both) • CI run 51669187311, job 159717020204</text>
+<text x="84" y="333" font-size="19" font-weight="700">Maximum</text>
+<rect x="252" y="311" width="670" height="29" rx="4" fill="#F0F0F0"/>
+<rect x="252" y="311" width="335" height="29" rx="4" fill="#3158DA"/>
+<text x="604" y="333" font-size="19" font-weight="700">5.0000 s</text>
+<text x="84" y="385" font-size="19" font-weight="700">Observed</text>
+<rect x="252" y="363" width="670" height="29" rx="4" fill="#F0F0F0"/>
+<rect x="252" y="363" width="544.4152" height="29" rx="4" fill="#101C34"/>
+<text x="813" y="385" font-size="19" font-weight="700">8.1256 s</text>
+<path d="M587 304V399" stroke="#3158DA" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="945" y="335" font-size="16" font-weight="700" fill="#A12B2B">FAILED</text>
+<text x="945" y="360" font-size="17" fill="#A12B2B">Deadline overrun</text>
+<path d="M84 415H1116" stroke="#101C34" stroke-opacity=".14"/>
+<text x="84" y="449" font-size="17" font-weight="700">Installed-wheel smoke</text><text x="84" y="474" font-size="17" fill="#276344">PASS</text>
+<text x="450" y="449" font-size="17" font-weight="700">Windows file-spool contrast study</text><text x="450" y="474" font-size="17" fill="#276344">PASS</text>
+<text x="60" y="552" font-size="20" font-weight="700">Implementation remains under review. No production or cross-platform readiness claim.</text>
+<text x="60" y="587" font-size="16" fill="#43516A">Evidence: PR #1 • commit 441ca0c • elapsed rounded to four decimal places • chart uses shared scale (0–10 s).</text>
+<text x="1140" y="607" text-anchor="end" font-size="13" fill="#43516A">Documentation illustration / not a product UI</text>
+</g></svg>
